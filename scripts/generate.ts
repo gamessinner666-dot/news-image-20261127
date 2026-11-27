@@ -82,7 +82,7 @@ const STORIES: Story[] = [
     epistemic: 'OFFICIAL',
     headline: 'China deploys state funds to lift stocks; Shanghai jumps 3.7%',
     summary:
-      'Premier Li Qiang’s cabinet elevates Central Huijin as a stabilization fund and urges buybacks; Shanghai closes up 3.73% at 3,606.49 (State Council · Reuters).',
+      'Premier Li Qiang’s State Council backs Central Huijin as a stabilization fund; Shanghai closes up 3.73% at 3,606.49 (State Council · Reuters).',
     why: 'Rare cabinet intervention aims to steady stocks near 16-month lows.',
     lon: 116.4,
     lat: 39.9,
@@ -101,7 +101,7 @@ const STORIES: Story[] = [
     summary: 'Special votes leave ruling bloc at 65 of 130 seats (incl. overhang); Opportunity Party holds balance (AP · BBC).',
     lon: 174.78,
     lat: -41.29,
-    pinOffset: [-6, 0],
+    pinOffset: [-8, 0],
   },
   {
     id: 5,
@@ -462,7 +462,7 @@ const STORIES: Story[] = [
     field: 'Markets',
     location: 'New York',
     epistemic: 'CONFIRMED',
-    headline: 'Wall Street closes higher in Black Friday session; gold rebounds past $3,660',
+    headline: 'Wall Street closes higher in shortened Black Friday holiday trading session',
     summary: '',
     lon: -74.01,
     lat: 40.71,
