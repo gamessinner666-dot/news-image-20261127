@@ -1,8 +1,8 @@
 # The World in One Day — Friday 27 November 2026 (`news-image-20261127`)
 
-[![Make.fun Bounty](https://make.fun/badges/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
-[![Current Rank](https://make.fun/badges/news-image-20261127/proganda/rank.svg)](https://make.fun/bounty/news-image-20261127)
-[![Reward](https://make.fun/badges/news-image-20261127/proganda/reward.svg)](https://make.fun/bounty/news-image-20261127)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/gamessinner666-dot/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/gamessinner666-dot/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 An archival editorial broadsheet summarizing **Friday 27 November 2026**'s world news in one crisp `1024×1024` lossless PNG image, built for the [make.fun `news-image-20261127`](https://make.fun/bounty/news-image-20261127) daily world-news competition ([join make.fun](https://make.fun/?ref=proganda)).
 
