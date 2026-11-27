@@ -8,10 +8,10 @@ An archival editorial broadsheet summarizing **Friday 27 November 2026**'s world
 
 ## Editorial Architecture
 
-- **49 Verified Single-Day Stories** strictly from **Friday 27 November 2026**, spanning **9 world regions** (`EU`, `EA`, `ME`, `AF`, `SA`, `NA`, `LA`, `OC`, `GL`) and **18 distinct beats**.
+- **39 High-Impact Single-Day Stories** strictly from **Friday 27 November 2026**, spanning **9 world regions** (`EU`, `EA`, `AF`, `ME`, `SA`, `NA`, `LA`, `OC`, `GL`) and **18 distinct beats**.
 - **13 Pure-Pictorial Archival Vector Scenes** (`#1–#3` Hero Leads + `#4–#13` Medium Cards) crafted in a unified archival print palette with zero cluttering text boxes over artwork.
-- **36 Single-Story Digest Briefs** (`#14–#49`, strict `1 line = 1 story = 1 dateline`) paired with an equirectangular **World Locator Map** (`11` numbered pins + `35` colored dots + `3` off-map Global/Space chips = `49`).
-- **Explicit Epistemic Provenance** (`OFFICIAL`, `CONFIRMED`, `REPORTED`, `CLAIM`) and a crimson **`DATE CHECK`** audit box listing excluded Thursday 26 Nov and scheduled 28–30 Nov events.
+- **26 Single-Story Digest Briefs** (`#14–#39`, strict `1 line = 1 story = 1 dateline`) paired with an equirectangular **World Locator Map** (`11` numbered pins + `26` colored dots + `2` off-map Global/Space chips = `39`).
+- **Explicit Epistemic Provenance** (`OFFICIAL`, `CONFIRMED`, `REPORTED`, `CLAIM`) and a **`DATE BOUNDARY`** strip separating excluded Thursday 26 Nov and scheduled 29–30 Nov events.
 
 ## Usage
 
